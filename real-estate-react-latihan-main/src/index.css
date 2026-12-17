@@ -1,0 +1,113 @@
+:root {
+  --text: #6b5648;
+  --text-h: #3b2416;
+  --bg: #fbf6f0;
+  --border: #e4d6c8;
+  --code-bg: #f1e4d6;
+  --accent: #8b5e3c;
+  --accent-bg: rgba(139, 94, 60, 0.12);
+  --accent-border: rgba(139, 94, 60, 0.45);
+  --social-bg: rgba(241, 228, 214, 0.65);
+  --shadow:
+    rgba(59, 36, 22, 0.12) 0 10px 15px -3px,
+    rgba(59, 36, 22, 0.06) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #d6c2b2;
+    --text-h: #f5ede4;
+    --bg: #221712;
+    --border: #4a3528;
+    --code-bg: #2f2119;
+    --accent: #d2a679;
+    --accent-bg: rgba(210, 166, 121, 0.16);
+    --accent-border: rgba(210, 166, 121, 0.5);
+    --social-bg: rgba(74, 53, 40, 0.45);
+    --shadow:
+      rgba(0, 0, 0, 0.35) 0 10px 15px -3px,
+      rgba(0, 0, 0, 0.2) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}

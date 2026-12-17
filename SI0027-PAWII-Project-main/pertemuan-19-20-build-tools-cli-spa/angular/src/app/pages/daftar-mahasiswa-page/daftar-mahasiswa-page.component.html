@@ -1,0 +1,6 @@
+<app-search-bar [keyword]="keyword" (search)="onSearch($event)"></app-search-bar>
+<app-mahasiswa-list [mahasiswa]="mahasiswaTersaring"></app-mahasiswa-list>
+<!-- Baris ini membuat footer pada halaman daftar mahasiswa. -->
+<!-- Class env-footer menghubungkan elemen ini dengan aturan tampilan CSS. -->
+<!-- Interpolasi {{ apiBaseUrl }} memasukkan nilai URL API dari component ke halaman. -->
+<footer class="env-footer">Terhubung ke: {{ apiBaseUrl }}</footer>
